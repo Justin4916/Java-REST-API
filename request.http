@@ -1,0 +1,21 @@
+### GET
+GET http://localhost:8080/TomCatPractice_war/hello
+
+### POST
+POST http://localhost:8080/TomCatPractice_war/hello
+Content-Type: application/json
+
+{
+
+  "username": "Justin",
+
+  "email": "justin@example.com",
+
+  "age": 19
+
+}
+### PUT
+PUT http://localhost:8080/TomCatPractice_war/hello
+
+### DELETE
+DELETE http://localhost:8080/TomCatPractice_war/hello
