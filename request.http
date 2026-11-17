@@ -1,21 +1,45 @@
-### GET
-GET http://localhost:8080/TomCatPractice_war/hello
-
-### POST
-POST http://localhost:8080/TomCatPractice_war/hello
+###create user Justin
+POST http://localhost:8080/TomCatPractice_war/users
 Content-Type: application/json
 
 {
-
   "username": "Justin",
-
   "email": "justin@example.com",
-
-  "age": 19
-
+  "age" : 19
 }
-### PUT
-PUT http://localhost:8080/TomCatPractice_war/hello
 
-### DELETE
-DELETE http://localhost:8080/TomCatPractice_war/hello
+
+###create user Sarah
+
+POST http://localhost:8080/TomCatPractice_war/users
+Content-Type: application/json
+
+{
+  "username": "Sarah",
+  "email": "sarah@example.com",
+  "age": 20
+}
+###GET ALL USERS
+GET http://localhost:8080/TomCatPractice_war/users
+
+###GET USER BY ID
+GET http://localhost:8080/TomCatPractice_war/users/1
+
+###UPDATE USER
+PUT http://localhost:8080/TomCatPractice_war/users/1
+Content-Type: application/json
+
+{
+  "username": "Justin Updated",
+  "email": "updated@example.com",
+  "age": 20
+}
+
+###DELETE USER
+DELETE http://localhost:8080/TomCatPractice_war/users/1
+###VERIFY DELETION (EXPECTED 404)
+GET http://localhost:8080/TomCatPractice_war/users/1
+
+
+
+
